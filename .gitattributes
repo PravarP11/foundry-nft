@@ -1,0 +1,2 @@
+# Keep SVG files with LF line endings to ensure consistent base64 encoding
+images/**/*.svg binary
